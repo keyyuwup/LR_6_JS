@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №6</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Генератор (Варіант 20)</h1>
+        <div id="tabs">
+            <div class="tab whiteborder">Border Radius</div>
+            <div class="tab">Vertical Align</div>
+            <div class="tab">Visibility</div>
+            <div class="tabContent show">
+                <h3>Налаштування Border Radius</h3>
+                <div class="controls">
+                    <div class="control-group">
+                        <label>Верхній лівий: <input type="range" id="rtl" min="0" max="100" value="0"> <span id="val_rtl">0</span>px</label>
+                    </div>
+                    <div class="control-group">
+                        <label>Верхній правий: <input type="range" id="rtr" min="0" max="100" value="0"> <span id="val_rtr">0</span>px</label>
+                    </div>
+                    <div class="control-group">
+                        <label>Нижній правий: <input type="range" id="rbr" min="0" max="100" value="0"> <span id="val_rbr">0</span>px</label>
+                    </div>
+                    <div class="control-group">
+                        <label>Нижній лівий: <input type="range" id="rbl" min="0" max="100" value="0"> <span id="val_rbl">0</span>px</label>
+                    </div>
+                </div>
+                <div id="block-preview" class="preview-box"></div>
+            </div>
+            <div class="tabContent hide">
+                <h3>Налаштування Vertical Align</h3>
+                <p>Виберіть вирівнювання червоного квадрата відносно тексту:</p>
+                <div class="controls">
+                    <select id="vertical-select">
+                        <option value="baseline">baseline</option>
+                        <option value="top">top</option>
+                        <option value="middle">middle</option>
+                        <option value="bottom">bottom</option>
+                        <option value="sub">sub</option>
+                        <option value="super">super</option>
+                        <option value="text-top">text-top</option>
+                        <option value="text-bottom">text-bottom</option>
+                    </select>
+                </div>
+                <div class="preview-line">
+                    <span class="text-ref">Текст для орієнтиру</span>
+                    <div id="valign-box" class="small-box">Box</div>
+                    <span class="text-ref">Текст після</span>
+                </div>
+            </div>
+            <div class="tabContent hide">
+                <h3>Налаштування Visibility</h3>
+                <p>Керування видимістю елемента:</p>
+                <div class="controls">
+                    <label><input type="radio" name="vis" value="visible" checked> visible (видимий)</label><br>
+                    <label><input type="radio" name="vis" value="hidden"> hidden (прихований)</label><br>
+                    <label><input type="radio" name="vis" value="collapse"> collapse (згорнутий)</label>
+                </div>
+                <div id="vis-box" class="preview-box">Я тут!</div>
+                <p>Текст під блоком (щоб бачити, чи займає блок місце).</p>
+            </div>
+        </div>
+        <div class="output-area">
+            <h3>Згенерований CSS код:</h3>
+            <textarea id="css-output" readonly></textarea>
+        </div>
+    </div>
+    <script src="scripts.js"></script>
+</body>
+</html>

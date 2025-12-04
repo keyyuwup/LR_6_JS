@@ -1,0 +1,116 @@
+body {
+    font-family: sans-serif;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#tabs .tab {
+    display: inline-block;
+    padding: 10px 20px;
+    cursor: pointer;
+    position: relative;
+    z-index: 5;
+    background: #eee;
+    margin-right: 2px;
+    border-radius: 5px 5px 0 0;
+    border: 1px solid #ccc;
+    border-bottom: none;
+}
+
+#tabs .whiteborder {
+    background: #fff;
+    border: 1px solid #707070;
+    border-bottom: 1px solid #fff;
+    font-weight: bold;
+}
+
+#tabs .tabContent {
+    min-height: 250px; 
+    border: 1px solid #707070;
+    position: relative;
+    top: -1px;
+    z-index: 1;
+    padding: 20px;
+    border-radius: 0 0 5px 5px;
+    background: #fff;
+}
+
+#tabs .hide {
+    display: none;
+}
+
+#tabs .show {
+    display: block;
+}
+
+.controls {
+    margin-bottom: 20px;
+}
+
+.control-group {
+    margin-bottom: 10px;
+}
+
+input[type="range"] {
+    vertical-align: middle;
+    width: 200px;
+}
+
+.preview-box {
+    width: 150px;
+    height: 150px;
+    background: green;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid darkgreen;
+    transition: all 0.3s;
+}
+
+.preview-line {
+    border: 1px dashed #ccc;
+    padding: 10px;
+    font-size: 20px;
+    line-height: 1.5;
+    background: #fafafa;
+}
+
+.small-box {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    background: red;
+    border: 1px solid darkred;
+    color: white;
+    font-size: 12px;
+    text-align: center;
+    line-height: 50px;
+}
+
+.text-ref {
+    background: #e0e0e0;
+}
+
+.output-area {
+    margin-top: 20px;
+}
+
+textarea {
+    width: 100%;
+    height: 80px;
+    padding: 10px;
+    font-family: monospace;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    resize: vertical;
+}
